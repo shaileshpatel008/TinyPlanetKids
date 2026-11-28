@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200"><defs><radialGradient id="bb" cx="0.4" cy="0.3" r="0.75"><stop offset="0" stop-color="#FFFFFF"/><stop offset="0.55" stop-color="#F7EAF7"/><stop offset="1" stop-color="#E3C9EA"/></radialGradient></defs><ellipse cx="78" cy="40" rx="13" ry="38" fill="url(#bb)" transform="rotate(-10 78 40)"/><ellipse cx="78" cy="42" rx="6" ry="27" fill="#FFC2D6" transform="rotate(-10 78 42)"/>
+<ellipse cx="122" cy="40" rx="13" ry="38" fill="url(#bb)" transform="rotate(10 122 40)"/><ellipse cx="122" cy="42" rx="6" ry="27" fill="#FFC2D6" transform="rotate(10 122 42)"/>
+<ellipse cx="100" cy="156" rx="34" ry="30" fill="url(#bb)"/><path d="M84 132 L100 140 L116 132 L116 146 L100 140 L84 146 Z" fill="#B9A6FF"/>
+<circle cx="100" cy="96" r="42" fill="url(#bb)"/><ellipse cx="84" cy="72" rx="15" ry="7" fill="#FFFFFF" opacity="0.7" transform="rotate(-18 84 72)"/>
+<circle cx="66" cy="64" r="7" fill="#FF8FB8"/><circle cx="82" cy="56" r="7" fill="#FFD777"/><circle cx="100" cy="53" r="7.5" fill="#9EF0D6"/><circle cx="118" cy="56" r="7" fill="#FFB199"/><circle cx="134" cy="64" r="7" fill="#C5B5FF"/>
+<circle cx="66" cy="64" r="2.4" fill="#FFF6C8"/><circle cx="82" cy="56" r="2.4" fill="#FFFFFF"/><circle cx="100" cy="53" r="2.6" fill="#FFFFFF"/><circle cx="118" cy="56" r="2.4" fill="#FFFFFF"/><circle cx="134" cy="64" r="2.4" fill="#FFFFFF"/>
+<ellipse cx="84" cy="98" rx="9" ry="11" fill="#2A1B4D"/><ellipse cx="116" cy="98" rx="9" ry="11" fill="#2A1B4D"/>
+<circle cx="87" cy="94" r="3.6" fill="#FFFFFF"/><circle cx="119" cy="94" r="3.6" fill="#FFFFFF"/>
+<path d="M74 90 L70 86 M126 90 L130 86" stroke="#2A1B4D" stroke-width="2.4" stroke-linecap="round"/>
+<path d="M96 108 L104 108 L100 113 Z" fill="#FF8FB8"/><path d="M94 116 Q100 121 106 116" stroke="#2A1B4D" stroke-width="2.6" fill="none" stroke-linecap="round"/>
+<ellipse cx="70" cy="110" rx="8" ry="4.5" fill="#FFB3CC" opacity="0.8"/><ellipse cx="130" cy="110" rx="8" ry="4.5" fill="#FFB3CC" opacity="0.8"/>
+<ellipse cx="82" cy="184" rx="12" ry="6" fill="#F3D8EC"/><ellipse cx="118" cy="184" rx="12" ry="6" fill="#F3D8EC"/></svg>
